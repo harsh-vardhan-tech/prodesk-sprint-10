@@ -2,6 +2,11 @@
 
 this is my sprint 10 track a frontend project for prodesk it internship where i upgraded my sprint 9 cine-stream nextjs app using redux toolkit for global state sidebar filtering render optimization and dark light theme mode
 
+## live demo
+
+live url: https://prodesk-sprint-10-six.vercel.app
+github repo: https://github.com/harsh-vardhan-tech/prodesk-sprint-10
+
 ## what this project does
 
 all global data like favorite movies sidebar filters search query and dark or light theme now live inside a single redux toolkit store instead of context api when you change any filter in the sidebar like genre rating or year the movie grid updates right away using memo hooks to skip extra re renders favorites and theme also save in localstorage so they stay saved on reload
