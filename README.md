@@ -5,7 +5,7 @@ this is my sprint 10 track a frontend project for prodesk it internship where i 
 ## live demo
 
 live url: https://prodesk-sprint-10-six.vercel.app
-github repo: https://github.com/harsh-vardhan-tech/prodesk-sprint-10
+
 
 ## what this project does
 
